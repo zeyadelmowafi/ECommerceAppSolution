@@ -1,0 +1,11 @@
+[
+  {
+    "Name": "ECommerce API",
+    "Projects": [
+      {
+        "Path": "ECommerce.API\\ECommerce.API.csproj",
+        "Action": "Start"
+      }
+    ]
+  }
+]
